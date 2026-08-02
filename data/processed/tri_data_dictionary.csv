@@ -1,0 +1,44 @@
+field,description
+country,Country or region observation.
+region,Analytical region grouping.
+year,Reference year or latest available year.
+data_source_note,Source description for the observation.
+neet_rate_15_24_pct,"Youth not in employment, education, or training, percent of ages 15-24."
+youth_unemployment_pct,Youth unemployment rate.
+labor_force_participation_pct,Labor force participation rate; lower values imply weaker attachment.
+inflation_pct,Consumer inflation rate used as cost-of-living pressure.
+gdp_per_capita_usd,GDP per capita in current US dollars.
+poverty_headcount_pct,Poverty headcount or poverty exposure proxy.
+secondary_school_enrollment_pct,Secondary school enrollment; lower values imply an education gap.
+urban_population_pct,"Urban population share, included for context."
+dependency_ratio_pct,Age dependency ratio.
+social_protection_spend_pct_gdp,Social protection spend proxy where available.
+informal_employment_pct,Informal employment proxy where available.
+missing_indicator_count,Number of numeric fields imputed for the observation.
+imputed_fields,Semicolon-delimited list of imputed fields.
+data_quality_flag,Complete or imputed observation flag.
+neet_risk,Normalized 0-1 NEET risk component.
+youth_unemployment_risk,Normalized 0-1 youth unemployment risk component.
+poverty_risk,Normalized 0-1 poverty risk component.
+education_gap_risk,Reverse-coded normalized 0-1 education gap component.
+labor_market_risk,Reverse-coded normalized 0-1 labor-market weakness component.
+inflation_risk,Normalized 0-1 inflation pressure component.
+dependency_risk,Normalized 0-1 dependency pressure component.
+income_weakness_risk,Reverse-coded normalized 0-1 income weakness component.
+tri_score,"Weighted sum of the eight risk components, scaled from 0 to 100."
+tri_equal_weight_score,Equal-weight benchmark score scaled from 0 to 100.
+risk_band,"Low, moderate, or high band assigned from the TRI score."
+top_risk_driver,Largest weighted component contribution to TRI.
+second_risk_driver,Second-largest weighted component contribution to TRI.
+recommended_policy_action,Transparent rule-based action mapped from the risk band.
+classification_stability_pct,Share of weight simulations retaining the baseline risk band.
+scenario_tri_score,TRI score after applying a named aid-exit scenario equation.
+benefit_cost_ratio_proxy,Directional avoided-benefit proxy divided by program-cost proxy.
+neet_risk_weighted_contribution,neet_risk multiplied by its TRI model weight.
+youth_unemployment_risk_weighted_contribution,youth_unemployment_risk multiplied by its TRI model weight.
+poverty_risk_weighted_contribution,poverty_risk multiplied by its TRI model weight.
+education_gap_risk_weighted_contribution,education_gap_risk multiplied by its TRI model weight.
+labor_market_risk_weighted_contribution,labor_market_risk multiplied by its TRI model weight.
+inflation_risk_weighted_contribution,inflation_risk multiplied by its TRI model weight.
+dependency_risk_weighted_contribution,dependency_risk multiplied by its TRI model weight.
+income_weakness_risk_weighted_contribution,income_weakness_risk multiplied by its TRI model weight.

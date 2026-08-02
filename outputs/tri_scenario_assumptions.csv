@@ -1,0 +1,30 @@
+assumption,value,notes
+monthly_aid_cost_per_person,75.0,Prototype monthly aid cost used for comparable scenario math.
+administrative_cost_rate,0.12,Applied to direct aid and labor-support costs.
+avoided_regression_benefit_per_risk_point,120.0,Proxy benefit per TRI point avoided versus rapid withdrawal.
+beneficiary_base,10000.0,Scale proxy only; it is not an observed beneficiary count.
+beneficiary_poverty_multiplier,0.75,Raises the scale proxy with normalized poverty risk.
+rapid_months,3.0,Months of support in the rapid-withdrawal scenario.
+rapid_base_shock,3.0,Explicit prototype coefficient used in the transparent scenario equations.
+rapid_neet_coefficient,9.0,Explicit prototype coefficient used in the transparent scenario equations.
+rapid_poverty_coefficient,8.0,Explicit prototype coefficient used in the transparent scenario equations.
+rapid_inflation_coefficient,4.0,Explicit prototype coefficient used in the transparent scenario equations.
+gradual_months,8.0,Months of support in the gradual-taper scenario.
+gradual_labor_support_cost,80.0,Explicit prototype coefficient used in the transparent scenario equations.
+gradual_base_shock,1.0,Explicit prototype coefficient used in the transparent scenario equations.
+gradual_neet_coefficient,2.5,Explicit prototype coefficient used in the transparent scenario equations.
+gradual_poverty_coefficient,2.0,Explicit prototype coefficient used in the transparent scenario equations.
+gradual_inflation_coefficient,1.0,Explicit prototype coefficient used in the transparent scenario equations.
+gradual_education_offset,2.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_months,12.0,Months of support in the targeted-extension scenario.
+targeted_high_base_reduction,7.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_high_poverty_coefficient,8.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_high_neet_coefficient,6.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_high_youth_unemployment_coefficient,4.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_moderate_base_reduction,4.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_moderate_poverty_coefficient,3.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_moderate_neet_coefficient,2.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_low_reduction,2.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_high_labor_support_cost,225.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_moderate_labor_support_cost,140.0,Explicit prototype coefficient used in the transparent scenario equations.
+targeted_low_labor_support_cost,60.0,Explicit prototype coefficient used in the transparent scenario equations.

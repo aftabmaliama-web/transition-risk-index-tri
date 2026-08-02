@@ -1,0 +1,16 @@
+field,missing_count,missing_pct,handling_rule
+country,0,0.0,Required descriptive field; review manually if missing.
+region,0,0.0,Required descriptive field; review manually if missing.
+year,0,0.0,Filled with median available year.
+data_source_note,0,0.0,Required descriptive field; review manually if missing.
+neet_rate_15_24_pct,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+youth_unemployment_pct,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+labor_force_participation_pct,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+inflation_pct,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+gdp_per_capita_usd,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+poverty_headcount_pct,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+secondary_school_enrollment_pct,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+urban_population_pct,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+dependency_ratio_pct,0,0.0,"Numeric field filled with region median, then global median if region median unavailable."
+social_protection_spend_pct_gdp,1,4.17,"Numeric field filled with region median, then global median if region median unavailable."
+informal_employment_pct,1,4.17,"Numeric field filled with region median, then global median if region median unavailable."

@@ -1,0 +1,9 @@
+risk_feature,source_indicator,higher_raw_is_risk,scaling_method,lower_bound_used,upper_bound_used,description
+neet_risk,neet_rate_15_24_pct,True,5th-95th percentile-clipped min-max,15.775,34.705,High youth NEET rates imply transition fragility.
+youth_unemployment_risk,youth_unemployment_pct,True,5th-95th percentile-clipped min-max,7.96,23.36,High youth unemployment implies weaker labor absorption.
+poverty_risk,poverty_headcount_pct,True,5th-95th percentile-clipped min-max,8.975,53.845,High poverty exposure increases risk during aid withdrawal.
+education_gap_risk,secondary_school_enrollment_pct,False,5th-95th percentile-clipped min-max,39.695,95.675,Lower secondary enrollment is reverse-coded as an education gap.
+labor_market_risk,labor_force_participation_pct,False,5th-95th percentile-clipped min-max,44.475,78.355,Lower labor force participation is reverse-coded as labor-market weakness.
+inflation_risk,inflation_pct,True,5th-95th percentile-clipped min-max,3.36,30.05,Higher inflation is treated as cost-of-living pressure.
+dependency_risk,dependency_ratio_pct,True,5th-95th percentile-clipped min-max,45.365,88.625,Higher dependency ratios imply more household pressure.
+income_weakness_risk,gdp_per_capita_usd,False,5th-95th percentile-clipped min-max,645.6,4714.05,Lower GDP per capita is reverse-coded as income weakness.

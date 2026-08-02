@@ -1,0 +1,25 @@
+country,baseline_tri_score,mean_simulated_score,std_simulated_score,min_score,max_score,baseline_risk_band,most_common_simulated_band,classification_stability_pct,classification_unstable_flag,oat_score_range,oat_band_changed
+Mozambique,59.25,59.15,4.58,41.78,74.52,Moderate transition risk,Moderate transition risk,56.8,unstable,3.19,1
+Tanzania,32.64,32.47,4.17,18.75,48.31,Moderate transition risk,Moderate transition risk,70.5,unstable,2.7,0
+Nepal,56.15,56.28,3.47,44.13,70.04,Moderate transition risk,Moderate transition risk,85.9,stable,2.86,0
+Egypt,56.09,56.18,2.79,47.61,66.82,Moderate transition risk,Moderate transition risk,91.5,stable,1.67,0
+Malawi,65.11,64.93,3.57,47.74,75.97,High transition risk,High transition risk,91.7,stable,3.19,0
+South Africa,50.27,50.54,4.25,36.44,67.28,Moderate transition risk,Moderate transition risk,99.0,stable,3.76,0
+Senegal,54.25,54.26,2.57,44.34,61.13,Moderate transition risk,Moderate transition risk,99.0,stable,2.07,0
+Sri Lanka,50.53,50.7,3.99,37.07,67.84,Moderate transition risk,Moderate transition risk,99.4,stable,2.97,0
+Kenya,34.9,34.82,1.85,29.0,40.64,Moderate transition risk,Moderate transition risk,99.4,stable,1.37,0
+Morocco,41.58,41.76,3.86,29.76,60.26,Moderate transition risk,Moderate transition risk,99.8,stable,2.98,0
+Uganda,48.59,48.46,3.51,38.37,60.39,Moderate transition risk,Moderate transition risk,99.9,stable,2.31,0
+India,37.94,38.03,2.57,29.23,49.51,Moderate transition risk,Moderate transition risk,99.9,stable,1.7,0
+Bangladesh,36.91,36.99,2.11,29.93,44.04,Moderate transition risk,Moderate transition risk,99.9,stable,1.98,0
+Ethiopia,46.65,46.45,3.53,32.38,58.5,Moderate transition risk,Moderate transition risk,100.0,stable,2.8,0
+Rwanda,49.25,49.11,2.92,39.73,58.31,Moderate transition risk,Moderate transition risk,100.0,stable,3.39,0
+Pakistan,75.44,75.45,2.75,66.46,83.01,High transition risk,High transition risk,100.0,stable,3.0,0
+Afghanistan,80.34,80.41,2.61,71.41,87.97,High transition risk,High transition risk,100.0,stable,2.35,0
+Cambodia,18.2,18.11,2.61,10.33,28.79,Low transition risk,Low transition risk,100.0,stable,1.83,0
+Zambia,71.75,71.76,2.51,64.21,79.98,High transition risk,High transition risk,100.0,stable,1.76,0
+Ghana,42.96,42.86,2.18,37.33,51.71,Moderate transition risk,Moderate transition risk,100.0,stable,2.28,0
+Nigeria,76.28,76.29,2.11,70.37,82.9,High transition risk,High transition risk,100.0,stable,2.38,0
+Indonesia,19.04,19.16,1.79,13.62,26.5,Low transition risk,Low transition risk,100.0,stable,1.52,0
+Philippines,19.65,19.65,1.02,17.09,23.52,Low transition risk,Low transition risk,100.0,stable,1.01,0
+Vietnam,2.94,2.93,0.58,1.5,4.81,Low transition risk,Low transition risk,100.0,stable,0.46,0
